@@ -30,7 +30,7 @@ const ROLES = [
     years: '2020 — 23',
     role: 'Person in Charge, voluntary teaching',
     org: 'Fujia',
-    note: 'Created the Zhanjiang project — two teaching sessions with 24 volunteers from four universities — and led the Shenzhen project before it.',
+    note: 'Created the Zhanjiang project — two teaching sessions with 24 volunteers from four universities — and led the Shenzhen project before it. The Zhanjiang project was awarded an HKU Law Sun Service Learning Fund grant in 2022.',
   },
   {
     years: '2022',
@@ -42,7 +42,7 @@ const ROLES = [
     years: '2024 — 26',
     role: 'Soprano',
     org: 'McGill Choral Society',
-    note: '',
+    note: 'In choirs since high school, where the school choir took a bronze award at Nanjing’s Jinling Choral Festival in 2019.',
   },
   {
     years: '2020 — 24',
