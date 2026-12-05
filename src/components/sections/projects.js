@@ -1,3 +1,4 @@
+import ProjectMark from '@components/project-mark';
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useStaticQuery, graphql } from 'gatsby';
 import { CSSTransition, TransitionGroup } from 'react-transition-group';
@@ -78,7 +79,7 @@ const StyledProject = styled.li`
 
   .project-top {
     ${({ theme }) => theme.mixins.flexBetween};
-    margin-bottom: 35px;
+    margin-bottom: 16px;
 
     .folder {
       color: var(--green);
@@ -246,6 +247,8 @@ const Projects = () => {
               )}
             </div>
           </div>
+
+          <ProjectMark title={title} />
 
           <h3 className="project-title">
             {external || github ? (
