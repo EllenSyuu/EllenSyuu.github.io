@@ -336,6 +336,45 @@ const Payoff = () => (
   </Mark>
 );
 
+// A question, the page it is answered from, and the one section it cites.
+const Cited = () => (
+  <Mark label="A question answered from a stack of documents, with the cited section highlighted">
+    <path
+      d="M8 26a8 8 0 0 1 8-8h52a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H34l-12 12V60h-6a8 8 0 0 1-8-8Z"
+      fill={C.ink}
+    />
+    <path d="M20 32h44M20 42h30" stroke={C.cream} strokeWidth="3" strokeLinecap="round" />
+    <rect x="118" y="6" width="74" height="84" fill={C.haze} />
+    <rect x="108" y="12" width="74" height="84" fill="#fffaf0" />
+    {[24, 34, 44, 64, 74, 84].map(y => (
+      <path
+        key={y}
+        d={`M118 ${y}h${y === 44 || y === 84 ? 36 : 54}`}
+        stroke={C.hill}
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+    ))}
+    <rect className="lit" x="114" y="49" width="62" height="10" rx="2" fill={C.gold} />
+    <path d="M76 39H104M182 54H214" stroke={C.ink} strokeWidth="1.4" fill="none" />
+    <path
+      d="M222 34h62M222 46h70M222 58h40"
+      stroke={C.back}
+      strokeWidth="3"
+      strokeLinecap="round"
+    />
+    <rect x="268" y="53" width="10" height="10" rx="2" fill={C.gold} />
+    <path d="M222 80h30" stroke={C.vermilion} strokeWidth="3" strokeLinecap="round" />
+    <path
+      d="M258 80h34"
+      stroke={C.haze}
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeDasharray="1 7"
+    />
+  </Mark>
+);
+
 // Two waves, counted by the week.
 const Waves = () => {
   const h = [4, 7, 14, 30, 58, 72, 50, 28, 14, 8, 6, 8, 12, 20, 30, 36, 32, 24, 16, 10, 6, 4];
@@ -358,6 +397,7 @@ const Waves = () => {
 };
 
 const MARKS = [
+  ['SDG 4 Indicator Assistant', Cited],
   ['Self-Consistency', Stopping],
   ['NumPyro', Checkpoint],
   ['JobVeyra', Funnel],
