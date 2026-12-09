@@ -427,7 +427,7 @@ const Featured = () => {
                       )}
                       {external && (
                         <a href={external} target="_blank" rel="noopener noreferrer">
-                          <Icon name="External" /> Live demo
+                          <Icon name="External" /> {/arxiv\.org/.test(external) ? 'Paper on arXiv' : 'Live demo'}
                         </a>
                       )}
                       {SCENES[scene] && figure && (

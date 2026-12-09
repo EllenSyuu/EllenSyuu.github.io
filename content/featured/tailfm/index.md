@@ -2,7 +2,7 @@
 date: '2026-01-04'
 slug: 'tailfm'
 title: 'Selection-valid tail-index inference'
-package: 'Python · preprint, 2026'
+package: 'Python · arXiv:2612.08077'
 overline: 'Extreme value theory · Independent'
 scene: 'tail'
 question: 'Can an interval for how heavy a tail is stay honest after you pick the threshold by looking at the data?'
@@ -13,10 +13,10 @@ figureCaption: 'From the preprint: Danish fire-insurance losses (n = 2,167), ban
 results:
   - value: '16 of 16'
     label: 'Pre-registered settings where the band kept coverage after four rules for choosing k; the usual interval at a chosen k fell below 80% in 12 of them, as low as 3%.'
-  - value: 'Preprint'
-    label: 'Proves a Bernstein–von Mises theorem at a misspecified working ρ′ and a coverage bound over the whole ρ range, with width shrinking like 1/√k. Code and every reported number archived on Zenodo (DOI 10.5281/zenodo.24022373).'
+  - value: 'arXiv'
+    label: 'arXiv:2612.08077. Proves a Bernstein–von Mises theorem at a misspecified working ρ′ and a coverage bound over the whole ρ range, with width shrinking like 1/√k. Code and every reported number archived on Zenodo (DOI 10.5281/zenodo.24022373).'
 github: 'https://github.com/EllenSyuu/tailfm-union-band'
-external: ''
+external: 'https://arxiv.org/abs/2612.08077'
 tech:
   - Python
   - NumPy · SciPy · SymPy
