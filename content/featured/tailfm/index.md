@@ -14,7 +14,7 @@ results:
   - value: '16 of 16'
     label: 'Pre-registered settings where the band kept coverage after four rules for choosing k; the usual interval at a chosen k fell below 80% in 12 of them, as low as 3%.'
   - value: 'arXiv'
-    label: 'arXiv:2612.08077. Proves a Bernstein–von Mises theorem at a misspecified working ρ′ and a coverage bound over the whole ρ range, with width shrinking like 1/√k. Code and every reported number archived on Zenodo (DOI 10.5281/zenodo.24022373).'
+    label: 'arXiv:2612.08077 [math.ST], 21 pages. Proves a Bernstein–von Mises theorem at a misspecified working ρ′ and a coverage bound over the whole ρ range, with width shrinking like 1/√k. Code and every reported number archived on Zenodo (DOI 10.5281/zenodo.24022373).'
 github: 'https://github.com/EllenSyuu/tailfm-union-band'
 external: 'https://arxiv.org/abs/2612.08077'
 tech:
