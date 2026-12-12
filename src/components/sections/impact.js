@@ -21,6 +21,12 @@ const ROLES = [
     note: 'Advised first-year students through the move from school to university; named Outstanding Science Student Peer Advisor, 2022–23.',
   },
   {
+    years: '2026 — now',
+    role: 'Offshore Mentor, Québec',
+    org: 'HKU Mentorship (Offshore) Programme',
+    note: 'Invited by HKU’s alumni office to mentor HKU exchange students in Québec; the first exchange term is January to May 2027.',
+  },
+  {
     years: '2024 — now',
     role: 'Alumni Connector',
     org: 'HKU Class of 2024',
