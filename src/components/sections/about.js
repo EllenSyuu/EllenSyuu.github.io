@@ -15,7 +15,7 @@ const PATH = [
   {
     place: 'Montréal',
     title: 'M.Sc. Mathematics & Statistics, McGill',
-    note: 'CGPA 3.88; NSERC research grant and Graduate Excellence Award. Thesis on covariate-dependent Archimax copulas for rainfall extremes in Québec.',
+    note: 'Graduate Excellence Award; funded through my supervisor’s NSERC grant. Thesis on covariate-dependent Archimax copulas for rainfall extremes in Québec.',
   },
   {
     place: 'Montréal',
